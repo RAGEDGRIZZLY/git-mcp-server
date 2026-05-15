@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+requests
+pydantic
+gitpython
+python-multipart
